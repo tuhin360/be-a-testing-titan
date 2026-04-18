@@ -1,0 +1,20 @@
+{
+  "name": "be-a-testing-titan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest --reporter verbose --run"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.0",
+  "devDependencies": {
+    "vitest": "^4.1.4"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0"
+  }
+}
